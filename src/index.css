@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.drop-shadow-3d {
+  text-shadow: 2px 2px 0 #be123c, 4px 4px 10px #000;
+}
